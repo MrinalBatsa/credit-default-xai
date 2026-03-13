@@ -1,1 +1,1 @@
-# credit-default-xai source package
+# credit-default-explainability source package

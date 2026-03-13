@@ -46,7 +46,7 @@ This project builds an **interpretable** ML model that:
 ## 🗂 Project Structure
 
 ```
-credit-default-xai/
+credit-default-explainability/
 │
 ├── data/
 │   └── default_credit.csv          # Raw dataset
@@ -76,8 +76,8 @@ credit-default-xai/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/credit-default-xai.git
-cd credit-default-xai
+git clone https://github.com/<your-username>/credit-default-explainability.git
+cd credit-default-explainability
 
 # 2. Create a virtual environment (recommended)
 python -m venv venv
